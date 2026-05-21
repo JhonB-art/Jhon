@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>SportFlow - Perfil</title>
+    <style>
+        body { margin: 0; background: #1a1a1a; color: white; font-family: sans-serif; display: flex; height: 100vh; }
+        .sidebar { width: 200px; border-right: 1px solid #333; padding: 20px; text-align: center; }
+        .sidebar h2, .nav-link { color: #CCFF00; text-decoration: none; font-weight: bold; }
+        .nav-link { display: block; margin-top: 30px; font-size: 13px; }
+        .main { flex: 1; padding: 40px; background: #121212; display: flex; flex-direction: column; align-items: center; }
+        .card { background: #d1d1d1; color: black; padding: 30px; border-radius: 50px; width: 100%; max-width: 600px; box-shadow: 0 5px 15px rgba(0,0,0,0.5); }
+        .user-icon { width: 70px; height: 70px; background: #fff; border-radius: 50%; margin: 0 auto 15px; border: 2px solid #555; display: flex; align-items: center; justify-content: center; font-size: 30px; }
+        .card p { margin: 10px 0; border-bottom: 1px solid #aaa; font-size: 14px; }
+        .btns { display: flex; justify-content: space-between; width: 100%; max-width: 660px; margin-top: 20px; }
+        .btn { background: #CCFF00; border: none; padding: 12px; font-weight: bold; width: 48%; cursor: pointer; text-transform: uppercase; }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <h2>SPORTFLOW</h2>
+        <div class="logo"></div>
+        <a href="dashboard.html" class="nav-link">INICIO</a>
+        <a href="ingresar.html" class="nav-link">INGRESAR PRODUCTO</a>
+        <a href="eliminar.html" class="nav-link">ELIMINAR PRODUCTO</a>
+    </div>
+    <div class="main">
+        <h2 style="color:#CCFF00; align-self:flex-start; margin-left:10%;">PERFIL</h2>
+        <div class="card">
+            <div class="user-icon">👤</div>
+            <p><strong>NOMBRE:</strong> JHON ESTEVAN BECERRA AROCA</p>
+            <p><strong>TELÉFONO:</strong> 3205117271</p>
+            <p><strong>CORREO:</strong> JHONBECERRAROCAOS@GMAIL.COM</p>
+            <p><strong>DONDE VIVE:</strong> NEIVA - (HUILA)</p>
+            <p><strong>DIRECCIÓN:</strong> CALLE 37 # 17-71 GUALANDAY</p>
+        </div>
+        <div class="btns">
+            <button class="btn" onclick="alert('Actualizando...')">Actualizar Datos</button>
+            <button class="btn" onclick="alert('Cambiando...')">Cambiar Contraseña</button>
+        </div>
+    </div>
+</body>
+</html>

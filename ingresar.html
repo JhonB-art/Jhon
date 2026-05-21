@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>SportFlow - Productos</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Arial', serif; }
+        body { background: #1a1a1a; display: flex; height: 100vh; color: white; overflow: hidden; }
+        
+        .sidebar { width: 200px; border-right: 1px solid #333; padding: 20px; display: flex; flex-direction: column; align-items: center; }
+        .brand { color: #CCFF00; margin-bottom: 10px; font-size: 1.2rem; }
+        .nav-link { color: #CCFF00; text-decoration: none; text-align: center; margin-bottom: 40px; font-size: 13px; font-weight: bold; text-transform: uppercase; }
+        .logout { margin-top: auto; color: #ddd; text-decoration: none; display: flex; align-items: center; font-size: 14px; }
+        .logout i { background: white; color: black; padding: 8px; border-radius: 50%; margin-right: 8px; }
+
+        .main { flex: 1; display: flex; flex-direction: column; padding: 20px 40px; background: #121212; }
+        .header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+        .search { background: #d1d1d1; border-radius: 20px; padding: 5px 15px; width: 60%; display: flex; align-items: center; }
+        .search input { background: none; border: none; outline: none; margin-left: 10px; width: 100%; }
+        .user { color: #CCFF00; display: flex; align-items: center; font-weight: bold; }
+        .user i { font-size: 25px; margin-right: 10px; border: 2px solid white; border-radius: 50%; padding: 2px; }
+
+        .table-box { width: 100%; max-width: 850px; margin: 20px auto; border-collapse: collapse; background: #d1d1d1; color: black; text-transform: uppercase; }
+        .table-box th, .table-box td { border: 1px solid #666; padding: 12px; text-align: center; }
+        .table-box th { color: #CCFF00; font-size: 1.1rem; font-weight: normal; }
+        .pos { color: #2ecc71; font-weight: bold; }
+        .neg { color: #e74c3c; font-weight: bold; }
+
+        .btn-save { background: #CCFF00; color: black; border: none; padding: 12px 80px; border-radius: 15px; font-size: 1.1rem; cursor: pointer; font-weight: bold; align-self: center; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <aside class="sidebar">
+        <h2 class="brand">SportFlow</h2>
+        <div class="logo"></div>
+        <a href="dashboard.html" class="nav-link">INICIO</a>
+        <a href="productos.html" class="nav-link">PRODUCTO</a>
+        <a href="eliminar.html" class="nav-link">ELIMINAR PRODUCTO</a>
+        <a href="index.html" class="logout"><i class="fa-solid fa-right-from-bracket"></i> SALIR</a>
+    </aside>
+
+    <main class="main">
+        <header class="header">
+            <div class="search"><i class="fa-solid fa-magnifying-glass" style="color:#555"></i><input type="text" placeholder="BUSCAR..."></div>
+            <div class="user"><i class="fa-solid fa-circle-user"></i> Jhon Becerra</div>
+        </header>
+
+        <h1 style="color:#CCFF00; text-align:center; margin: 20px 0;">Productos Disponibles</h1>
+
+        <table class="table-box">
+            <thead>
+                <tr><th>Producto</th><th>Talla</th><th>Marca</th><th>Color</th><th>Estado</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Camiseta</td><td>L</td><td>Adidas</td><td>Azul</td><td class="pos">Se encuentra</td></tr>
+                <tr><td>Pantaloneta</td><td>M</td><td>Nike</td><td>Negro</td><td class="neg">No encuentra</td></tr>
+                <tr><td>Media</td><td>Unica</td><td>Adidas</td><td>Blanco</td><td class="pos">Se encuentra</td></tr>
+                <tr><td>Zapatilla</td><td>40</td><td>New Balance</td><td>Verde</td><td class="neg">No encuentra</td></tr>
+            </tbody>
+        </table>
+
+        <button class="btn-save" onclick="alert('Inventario Actualizado')">Guardar</button>
+    </main>
+</body>
+</html>

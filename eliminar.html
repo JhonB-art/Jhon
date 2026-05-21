@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>SportFlow - Eliminar</title>
+    <style>
+        body { margin: 0; display: flex; background-color: #121212; color: white; font-family: sans-serif; }
+        .sidebar { width: 200px; background-color: #1a1a1a; height: 100vh; padding: 20px; }
+        .content { flex: 1; padding: 40px; text-align: center; }
+        .delete-box { background: #d9d9d9; color: black; padding: 30px; border-radius: 20px; max-width: 500px; margin: 40px auto; text-align: left; }
+        .btn-red { background: #ff3333; color: white; padding: 10px 40px; border: none; font-weight: bold; cursor: pointer; }
+        .btn-white { background: white; color: black; padding: 10px 40px; border: 1px solid #ccc; font-weight: bold; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="sidebar"> <h2 style="color:#d4ff33">SPORTFLOW</h2> <a href="dashboard.html" style="color:#d4ff33; text-decoration:none">VOLVER</a> </div>
+    <div class="content">
+        <h2 style="color:#d4ff33; text-align: left;">ELIMINAR PRODUCTO</h2>
+        <p style="color:#d4ff33; margin-top: 50px;">¿DESEAS ELIMINAR ESTOS PRODUCTOS?</p>
+        <div class="delete-box">
+            <p>CAMISETAS DEL F.C. BARCELONA</p>
+            <p>CAMISETAS DEL ATLETICO HUILA</p>
+            <hr>
+            <p><strong>CANTIDAD:</strong> 15 UNIDADES</p>
+        </div>
+        <div style="display:flex; justify-content:center; gap: 20px;">
+            <button class="btn-red">CONFIRMAR</button>
+            <button class="btn-white" onclick="location.href='dashboard.html'">CANCELAR</button>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportFlow - Dashboard</title>
+    <style>
+        body { margin: 0; display: flex; background-color: #121212; color: white; font-family: sans-serif; }
+        .sidebar { width: 200px; background-color: #1a1a1a; height: 100vh; padding: 20px; border-right: 1px solid #333; }
+        .sidebar h2 { color: #d4ff33; font-size: 1.2rem; margin-bottom: 50px; }
+        .nav-link { color: #d4ff33; text-decoration: none; display: block; margin: 25px 0; font-weight: bold; font-size: 0.9rem; }
+        .exit { margin-top: auto; color: white; text-decoration: none; display: flex; align-items: center; gap: 10px; position: absolute; bottom: 20px; }
+        .content { flex: 1; padding: 30px; }
+        .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 50px; }
+        .search { background: #d9d9d9; padding: 8px 20px; border-radius: 20px; width: 400px; border: none; }
+        .welcome { text-align: center; margin-top: 100px; }
+        .welcome h1 { color: #d4ff33; font-size: 2.5rem; }
+        .welcome p { max-width: 700px; margin: 20px auto; line-height: 1.6; text-transform: uppercase; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <h2>SPORTFLOW</h2>
+        <a href="ingresar.html" class="nav-link">INGRESAR PRODUCTO</a>
+        <a href="eliminar.html" class="nav-link">ELIMINAR PRODUCTO</a>
+        <a href="perfil.html" class="nav-link">PERFIL</a>
+        <a href="index.html" class="exit"> SALIR</a>
+    </div>
+    <div class="content">
+        <div class="top-bar">
+            <input type="text" class="search" placeholder="Q BUSCAR...">
+            <span style="color: #d4ff33;">JHON BECERRA</span>
+        </div>
+        <div class="welcome">
+            <h1>¡BIENVENIDOS A SPORTFLOW!</h1>
+            <p>SPORTFLOW es una plataforma digital desarrollada en la ciudad de Neiva, orientada a la gestión básica de inventario en almacenes deportivos. Su diseño modernos e intuitivo permite a los usuarios
+                 ingresar nuevos productos y eliminar productos existentes de manera rapida y organizada, facilitando el control del stock y mejorando la administración del negocio</p>
+        </div>
+    </div>
+</body>
+</html>
